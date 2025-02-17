@@ -1,0 +1,5 @@
+Adam,12A,Pending
+Sarah,12B,Checked In
+Daniel,13A,Pending
+Aina,13B,Pending
+Kevin,14A,Checked In
