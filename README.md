@@ -1,7 +1,7 @@
 # Airline check-in system
 
-[![tests](https://github.com/afnanamirruddin/python-airline-check-in-system/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-airline-check-in-system/actions/workflows/tests.yml)
-[![Open airline_check_in_system.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-airline-check-in-system/blob/main/airline_check_in_system.ipynb)
+[![tests](https://github.com/byafnan/python-airline-check-in-system/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-airline-check-in-system/actions/workflows/tests.yml)
+[![Open airline_check_in_system.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-airline-check-in-system/blob/main/airline_check_in_system.ipynb)
 
 A file-handling program for an airline gate. Passenger records live in a plain text file. The program reads them, appends a new passenger, updates one passenger's status to *Checked In*, rewrites the file, and finishes with a count of checked-in and pending passengers.
 
